@@ -1,6 +1,6 @@
 # Counting "Candies" at Halloween — Data Cleaning & Power BI Report
 
-📄 **[View the Full Dashboard Report (PDF)](Candy.pdf)**
+📄 **[View the MP4 of the Dashboard (mp4)](CandyClip.MP4)**
 
 ## Project Overview
 This project is an end-to-end data cleaning and business intelligence exercise built on the notoriously messy 2017 Halloween Candy Hierarchy survey dataset. Because the raw file comes from open-ended public survey responses, the primary focus of this work was data quality, standardization, and validation in Microsoft Power Query before designing a clear, readable Power BI report.
